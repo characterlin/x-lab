@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>X-Lab | Where Ideas Become Tools</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Nav -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-bracket">[</span> X-Lab <span class="logo-bracket">]</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#tools">工具集</a></li>
+        <li><a href="#incubator">孵化项目</a></li>
+        <li><a href="#about">关于</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="grid-lines"></div>
+      <div class="glow glow-1"></div>
+      <div class="glow glow-2"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-tag">Innovation Lab</p>
+      <h1 class="hero-title">
+        Where Ideas<br />Become <span class="highlight">Tools</span>
+      </h1>
+      <p class="hero-desc">
+        探索前沿 AI 能力，打造提效工具，孵化创新产品。
+      </p>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num" id="toolCount">4</span>
+          <span class="stat-label">AI 工具</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" id="projectCount">0</span>
+          <span class="stat-label">孵化项目</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">∞</span>
+          <span class="stat-label">可能性</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tools Section -->
+  <section class="section" id="tools">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">// TOOLKIT</p>
+        <h2 class="section-title">AI 工具集</h2>
+        <p class="section-desc">我们正在使用和验证的 AI 效率工具</p>
+      </div>
+
+      <div class="tool-grid">
+        <!-- Tool 1: 牛马AI -->
+        <a class="tool-card" href="https://niuma.limyai.com/" target="_blank" rel="noopener">
+          <div class="tool-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+            </svg>
+          </div>
+          <h3 class="tool-name">牛马 AI</h3>
+          <span class="tool-badge">本地化 Agent</span>
+          <p class="tool-desc">本地化人机协同基站，主打物理级隐私保护。支持全格式知识解析、自动化任务编排、多模型自由切换，数据不出本地。核心功能完全免费。</p>
+          <ul class="tool-features">
+            <li>全格式知识解析（PDF/Excel/PPT/音视频）</li>
+            <li>自动化任务编排 & 定时触发</li>
+            <li>多模型切换（GPT/Gemini/DeepSeek/本地模型）</li>
+          </ul>
+          <div class="tool-footer">
+            <span class="tool-audience">👥 全员适用</span>
+            <span class="tool-price">免费</span>
+          </div>
+        </a>
+
+        <!-- Tool 2: Accio -->
+        <a class="tool-card" href="https://www.accio.com/" target="_blank" rel="noopener">
+          <div class="tool-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+              <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+              <line x1="12" y1="22.08" x2="12" y2="12"/>
+            </svg>
+          </div>
+          <h3 class="tool-name">Accio</h3>
+          <span class="tool-badge badge-platform">AI 业务 Agent</span>
+          <p class="tool-desc">AI 驱动的主动型业务代理团队，覆盖从市场分析、产品设计到供应链采购及上架的全链路。支持图片找源、趋势发现、智能选品。</p>
+          <ul class="tool-features">
+            <li>供应商智能采购 & 图片找源</li>
+            <li>产品趋势研究 & 竞品分析</li>
+            <li>AI 产品设计 & Listing 生成</li>
+          </ul>
+          <div class="tool-footer">
+            <span class="tool-audience">🚀 业务 / 采购 / 运营</span>
+            <span class="tool-price">免费试用</span>
+          </div>
+        </a>
+
+        <!-- Tool 3: CodePilot -->
+        <a class="tool-card" href="https://www.codepilot.sh/" target="_blank" rel="noopener">
+          <div class="tool-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <polyline points="16 18 22 12 16 6"/>
+              <polyline points="8 6 2 12 8 18"/>
+              <line x1="14" y1="4" x2="10" y2="20"/>
+            </svg>
+          </div>
+          <h3 class="tool-name">CodePilot</h3>
+          <span class="tool-badge badge-dev">桌面开发 Agent</span>
+          <p class="tool-desc">开源桌面端 AI 开发助手，整合 Claude Code 与本地工作区。支持多会话、三种工作模式（Code/Plan/Ask）、权限控制，BYOK 无中间商。</p>
+          <ul class="tool-features">
+            <li>多会话聊天 & 项目上下文感知</li>
+            <li>Code / Plan / Ask 三种模式</li>
+            <li>技能系统 & 项目看板</li>
+          </ul>
+          <div class="tool-footer">
+            <span class="tool-audience">💻 技术团队</span>
+            <span class="tool-price">开源免费</span>
+          </div>
+        </a>
+
+        <!-- Tool 4: OpenCLI -->
+        <a class="tool-card" href="https://opencli.info/" target="_blank" rel="noopener">
+          <div class="tool-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="2" y="3" width="20" height="18" rx="2"/>
+              <polyline points="7 10 10 13 7 16"/>
+              <line x1="13" y1="16" x2="17" y2="16"/>
+            </svg>
+          </div>
+          <h3 class="tool-name">OpenCLI</h3>
+          <span class="tool-badge badge-ops">Web CLI 自动化</span>
+          <p class="tool-desc">将任何网站或 Electron 应用转化为命令行界面。复用浏览器登录态零安全风险，内置 AI Agent 能力，支持 58+ 平台自动化操控。</p>
+          <ul class="tool-features">
+            <li>网站 & 桌面应用 → CLI 命令化</li>
+            <li>AI Agent 自动发现 API 并生成适配器</li>
+            <li>记录 & 回放浏览器操作</li>
+          </ul>
+          <div class="tool-footer">
+            <span class="tool-audience">🛠️ 开发 / 自动化</span>
+            <span class="tool-price">开源免费</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Incubator Section -->
+  <section class="section section-dark" id="incubator">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">// INCUBATOR</p>
+        <h2 class="section-title">孵化项目</h2>
+        <p class="section-desc">从实验到产品，让创新落地</p>
+      </div>
+
+      <div class="incubator-empty">
+        <div class="empty-icon">
+          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+            <circle cx="12" cy="12" r="10"/>
+            <line x1="12" y1="8" x2="12" y2="16"/>
+            <line x1="8" y1="12" x2="16" y2="12"/>
+          </svg>
+        </div>
+        <p class="empty-text">项目孵化中，敬请期待</p>
+        <p class="empty-sub">有想法？找我们聊聊 →</p>
+      </div>
+
+      <!-- 未来项目卡片模板（注释保留，有项目时取消注释）
+      <div class="project-grid">
+        <div class="project-card">
+          <div class="project-status status-active">进行中</div>
+          <h3 class="project-name">项目名称</h3>
+          <p class="project-desc">项目简介</p>
+          <div class="project-meta">
+            <span>🧑‍💻 负责人</span>
+            <span>📅 2026 Q2</span>
+          </div>
+        </div>
+      </div>
+      -->
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">// ABOUT</p>
+        <h2 class="section-title">关于 X-Lab</h2>
+      </div>
+
+      <div class="about-content">
+        <div class="about-text">
+          <p>X-Lab 是公司的创新实验室，专注于探索 AI 前沿能力，将其转化为实际的效率工具和创新产品。</p>
+          <p>我们做两件事：</p>
+          <div class="about-missions">
+            <div class="mission">
+              <span class="mission-num">01</span>
+              <div>
+                <h4>工具赋能</h4>
+                <p>发掘、验证和推广 AI 效率工具，帮助各团队提升生产力。</p>
+              </div>
+            </div>
+            <div class="mission">
+              <span class="mission-num">02</span>
+              <div>
+                <h4>产品孵化</h4>
+                <p>基于 AI 能力孵化创新产品，从实验到落地。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-terminal">
+          <div class="terminal-header">
+            <span class="terminal-dot dot-red"></span>
+            <span class="terminal-dot dot-yellow"></span>
+            <span class="terminal-dot dot-green"></span>
+            <span class="terminal-title">x-lab@terminal</span>
+          </div>
+          <div class="terminal-body">
+            <p><span class="t-prompt">$</span> cat mission.txt</p>
+            <p class="t-output">Explore → Validate → Ship → Scale</p>
+            <p><span class="t-prompt">$</span> echo $STATUS</p>
+            <p class="t-output">🟢 Operational</p>
+            <p><span class="t-prompt">$</span> ls ./values/</p>
+            <p class="t-output">实用主义 &nbsp; 快速验证 &nbsp; 数据说话</p>
+            <p><span class="t-prompt">$</span> <span class="t-cursor">_</span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-logo">[ X-Lab ]</p>
+      <p class="footer-text">Where Ideas Become Tools</p>
+      <p class="footer-copy">&copy; 2026 X-Lab · Innovation Lab</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
